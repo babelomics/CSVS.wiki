@@ -1,6 +1,6 @@
 ## **Tutorial**
 
-To start using CSVS can access the CNVS web on this [link](http://csvs.babelomics.org/).
+To start using CSVS can access the CSVS web on this [link](http://csvs.babelomics.org/).
 
 
 ![CSVS start](https://github.com/babelomics/csvs/wiki/images/ciberer.png)
@@ -30,6 +30,23 @@ The CSVS tool provides various search filters.
 
 ![busqueda](https://github.com/babelomics/csvs/wiki/images/busquedarealizada.png)
 
+Frecuencies
+![frequencies](https://github.com/babelomics/csvs/wiki/images/frequencies.png)
 
+Phenotype
+![phenotype](https://github.com/babelomics/csvs/wiki/images/phenotype.png)
+
+Effect
+![effect](https://github.com/babelomics/csvs/wiki/images/effect.png)
+
+
+Stats
+
+Variants and samples per disease
+![stats](https://github.com/babelomics/csvs/wiki/images/stats.png)
+
+
+Variants and samples per technology
+![stats2](https://github.com/babelomics/csvs/wiki/images/stats2.png)
 
 
