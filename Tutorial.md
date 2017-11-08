@@ -66,8 +66,8 @@ The information shown would be the following:
 * phyloP: PhyloP scores measure evolutionary conservation at individual alignment sites. The scores are interpreted as follows compared to the evolution expected under neutral drift:
     * Positive scores -- Measure conservation, which is slower evolution than expected, at sites that are predicted to be conserved.
     * Negative scores -- Measure acceleration, which is faster evolution than expected, at sites that are predicted to be fast-evolving.
-* GERP:
-* CADD:
+* GERP: GERP identifies constrained elements in multiple alignments by quantifying substitution deficits.
+* CADD: Measures deleterious deletion of single nucleotide variants as well as insertion / deletion variants in the human genome.
 * Phenotypes:
    * Clinvar:
    * Cosmic:
