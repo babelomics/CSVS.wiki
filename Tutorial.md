@@ -36,6 +36,32 @@ When the user selects the desired filters, he must press to search to perform th
 
 ![busqueda](https://github.com/babelomics/csvs/wiki/images/busquedarealizada.png)
 
+The information shown would be the following:
+* Chr:
+* Position:
+* Alleles:
+* Gene:
+* Id:
+* MAF
+* 1000G MAF(phase 3)
+    * ALL:
+    * EUR:
+* ExAC
+    * ALL
+* ESP 6500
+    * ALL:
+    * Eur. Ame.: 
+* SIFT:
+* Polyphen:
+* PhastCons:
+* phyloP:
+* GERP:
+* CADD:
+* Phenotypes:
+   * Clinvar:
+   * Cosmic:
+   * GWas:
+
 
 Frecuencies
 ![frequencies](https://github.com/babelomics/csvs/wiki/images/frequencies.png)
