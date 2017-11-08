@@ -32,7 +32,7 @@ The CSVS tool provides various search filters.
 
 ![CSVS busqueda](https://github.com/babelomics/csvs/wiki/images/busqueda.png)
 
-When the user selects the desired filters, he must press to search to perform the search.The search result will be displayed in a data table. The table shows the variants of the CSVS database enriched with other annotations from other databases such as ClinVar, Cosmic and GWAS.
+When the user selects the desired filters, he must press to search to perform the search.The search result will be displayed in a data table. The table shows the variants of the CSVS database enriched with other annotations from [Cellbase](https://www.ncbi.nlm.nih.gov/pubmed/22693220). Cellbase is a database that integrates the most relevant biological information about genomic features and proteins, gene expression regulation, functional annotation, genomic variation and systems biology. Cellbase use the most relevant repositories such as Ensembl, Uniprot, Clinvar, COSMIC or IntAct among many others. For more information about cellbase click [here](http://docs.opencb.org/display/cellbase/Overview).
 
 ![busqueda](https://github.com/babelomics/csvs/wiki/images/busquedarealizada.png)
 
