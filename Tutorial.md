@@ -49,21 +49,23 @@ The information shown would be the following:
         * 1/1.
         * ./.:
     * Freq
-        * 0Freq:
-        * 1Freq:
-        * MAF:
+        * 0Freq: Frequency of 0.
+        * 1Freq: Frequency of 1.
+        * MAF: Minor allele frequency.
 * 1000G MAF(phase 3)
-    * ALL:
-    * EUR:
+    * ALL: Frequency
+    * EUR: Frequency
 * ExAC
-    * ALL
+    * ALL: Frequency
 * ESP 6500
-    * ALL:
-    * Eur. Ame.: 
-* SIFT:
-* Polyphen:
-* PhastCons:
-* phyloP:
+    * ALL: Frequency
+    * Eur. Ame.: Frecuency
+* SIFT: Parameter that predicts whether the substitution of an amino acid affects the function of the protein based on the sequence homology and the physical properties of the amino acids. SIFT can be applied to natural non-synonymous polymorphisms and laboratory-induced missense mutations.
+* Polyphen: Redicts possible impact of an amino acid substitution on the structure and function of a human protein using straightforward physical and comparative considerations.
+* PhastCons: Conservation scoring and identification of conserved elements
+* phyloP: PhyloP scores measure evolutionary conservation at individual alignment sites. The scores are interpreted as follows compared to the evolution expected under neutral drift:
+    * Positive scores -- Measure conservation, which is slower evolution than expected, at sites that are predicted to be conserved.
+    * Negative scores -- Measure acceleration, which is faster evolution than expected, at sites that are predicted to be fast-evolving.
 * GERP:
 * CADD:
 * Phenotypes:
