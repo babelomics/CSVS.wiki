@@ -37,12 +37,21 @@ When the user selects the desired filters, he must press to search to perform th
 ![busqueda](https://github.com/babelomics/csvs/wiki/images/busquedarealizada.png)
 
 The information shown would be the following:
-* Chr:
-* Position:
-* Alleles:
-* Gene:
-* Id:
+* Chr: Chromosome position.
+* Position: Variant position.
+* Alleles: Alleles of the variant.
+* Gene: Gene or genes in which the variant is located.
+* Id: Identifier of the variant.
 * MAF
+    * Genotypes
+        * 0/0:
+        * 0/1:
+        * 1/1.
+        * ./.:
+    * Freq
+        * 0Freq:
+        * 1Freq:
+        * MAF:
 * 1000G MAF(phase 3)
     * ALL:
     * EUR:
