@@ -47,7 +47,7 @@ The information shown would be the following:
         * 0/0:
         * 0/1:
         * 1/1.
-        * ./.:
+        * ./.:Missing values.
     * Freq
         * 0Freq: Frequency of 0.
         * 1Freq: Frequency of 1.
