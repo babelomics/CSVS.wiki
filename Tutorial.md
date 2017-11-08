@@ -69,9 +69,9 @@ The information shown would be the following:
 * GERP: GERP identifies constrained elements in multiple alignments by quantifying substitution deficits.
 * CADD: Measures deleterious deletion of single nucleotide variants as well as insertion / deletion variants in the human genome.
 * Phenotypes:
-   * Clinvar:
-   * Cosmic:
-   * GWas:
+   * Clinvar: [Clinvar](https://www.clinicalgenome.org/data-sharing/clinvar/) is a public archive of reports of the relationships among human variations and phenotypes hosted by the National Center for Biotechnology Information (NCBI) and funded by intramural National Institutes of Health (NIH) funding. In this column we note the phenotype of the variant that appears in Clinvar.
+   * Cosmic: Catalogue Of Somatic Mutations In Cancer ([COSMIC](http://cancer.sanger.ac.uk/cosmic)), is the world's largest and most comprehensive resource for exploring the impact of somatic mutations in human cancer.In this column we note the phenotype of the variant that appears in Cosmic.
+   * GWas: [GWas](https://www.ebi.ac.uk/gwas/) is a curated collection of all publiched genome-wide association studies. In this column we note the phenotype of the variant that appears in GWas.
 
 
 Frecuencies
