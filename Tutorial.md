@@ -20,13 +20,19 @@ The CSVS tool provides various search filters.
 1. Position: 
 	This filters have two possibilities:  
     *  Chromosomal Location: Region where narrow your search. Chromosome:Start-End. Ex.: 1:10004570-1004646.
-*  Gene: Visualize a particular gene. If you want see more than one gene,separate them with commas. Ex.: BRCA2,FAT3  
+    *  Gene: Visualize a particular gene. If you want see more than one gene,separate them with commas. Ex.: BRCA2,FAT3. The maximum number of genes you accept is 5.
+    This filter is required.This filter is required. You must indicate a search region or a gene.
+
+2. Subpopulations:
+
+3. Technologies: CSVS has data from different sequencing technologies. If you wish, you can filter by Illumina, Solid, Roche 454, IonTorrent / IonProton or Nanopore.
 
 ![filters](https://github.com/babelomics/csvs/wiki/images/busqueda1.png)
 
 
 ![CSVS busqueda](https://github.com/babelomics/csvs/wiki/images/busqueda.png)
 
+When the user selects the desired filters, he must press to search to perform the search.The search result will be displayed in a data table.
 
 ![busqueda](https://github.com/babelomics/csvs/wiki/images/busquedarealizada.png)
 
