@@ -44,22 +44,22 @@ The information shown would be the following:
 * Id: Identifier of the variant.
 * MAF
     * Genotypes
-        * 0/0:
-        * 0/1:
-        * 1/1.
+        * 0/0: Counting 0/0.
+        * 0/1: Counting 0/1.
+        * 1/1: Counting 1/1.
         * ./.:Missing values.
     * Freq
         * 0Freq: Frequency of 0.
         * 1Freq: Frequency of 1.
         * MAF: Minor allele frequency.
 * 1000G MAF(phase 3)
-    * ALL: Frequency
-    * EUR: Frequency
+    * ALL: Frequency recorded in 1000G for the variant selected for the entire population.
+    * EUR: Frequency recorded in 1000G for the variant selected for the European population.
 * ExAC
-    * ALL: Frequency
+    * ALL: Frequency recorded in ExAC database for the variant for the entire population.
 * ESP 6500
-    * ALL: Frequency
-    * Eur. Ame.: Frecuency
+    * ALL: Frequency recorded in ESP 6500 database for the variant for the entire population.
+    * Eur.Ame.: Frecuency recorded in ESP6500 database for the variant for European Amerindian.
 * SIFT: Parameter that predicts whether the substitution of an amino acid affects the function of the protein based on the sequence homology and the physical properties of the amino acids. SIFT can be applied to natural non-synonymous polymorphisms and laboratory-induced missense mutations.
 * Polyphen: Redicts possible impact of an amino acid substitution on the structure and function of a human protein using straightforward physical and comparative considerations.
 * PhastCons: Conservation scoring and identification of conserved elements
