@@ -10,7 +10,7 @@ On the first page you can see a start button to start using the application (1),
 
 
 
-
+![filters](https://github.com/babelomics/csvs/wiki/images/busqueda1.png)
 
 
 
@@ -27,7 +27,7 @@ The CSVS tool provides various search filters.
 
 3. Technologies: CSVS has data from different sequencing technologies. If you wish, you can filter by Illumina, Solid, Roche 454, IonTorrent / IonProton or Nanopore.
 
-![filters](https://github.com/babelomics/csvs/wiki/images/busqueda1.png)
+
 
 
 ![CSVS busqueda](https://github.com/babelomics/csvs/wiki/images/busqueda.png)
