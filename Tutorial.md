@@ -76,6 +76,9 @@ The information shown would be the following:
 
 If the user clicks on one of the variants shown, the user will be able to see in the lower part some extra information about it.
 
+Genomic context
+![gb](https://github.com/babelomics/csvs/wiki/images/genomebrowserCSVS.png)
+
 Frecuencies
 ![frequencies](https://github.com/babelomics/csvs/wiki/images/frequencies.png)
 
