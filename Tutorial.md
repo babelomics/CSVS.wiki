@@ -74,6 +74,8 @@ The information shown would be the following:
    * GWas: [GWas](https://www.ebi.ac.uk/gwas/) is a curated collection of all publiched genome-wide association studies. In this column we note the phenotype of the variant that appears in GWas.
 
 
+If the user clicks on one of the variants shown, the user will be able to see in the lower part some extra information about it.
+
 Frecuencies
 ![frequencies](https://github.com/babelomics/csvs/wiki/images/frequencies.png)
 
