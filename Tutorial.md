@@ -79,6 +79,10 @@ If the user clicks on one of the variants shown, the user will be able to see in
 Genomic context
 ![gb](https://github.com/babelomics/csvs/wiki/images/genomebrowserCSVS.png)
 
+The first tab that we find in the lower part is "Genomic context". In this tab, the variant within the genome is contextualized. In the region overview area, everything near our variant is zoomed in very far. Later and if we are with a zoom that allows it, we will see the nucleotide sequence of the reference genome GRCh37. The next display area shows the genes and transcripts. The next the snp and finally the variables of the CSVS. To move through the genome just click and drag to the direction you want.
+
+With the top buttons we can control the zoom and display or hide the display of the karyotype and chromosome panel.
+
 Frecuencies
 ![frequencies](https://github.com/babelomics/csvs/wiki/images/frequencies.png)
 
