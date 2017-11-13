@@ -3,9 +3,9 @@
 To start using CSVS can access the CSVS web on this [link](http://csvs.babelomics.org/).
 
 
-![CSVS start](https://github.com/babelomics/csvs/wiki/images/ciberer.png)
+![CSVS start](https://github.com/babelomics/csvs/wiki/images/inicialnum.png)
 
-On the first page you can see a start button to start using the application (1), a link for contribute to CSVS database(2), a principal menu(3) and button "i"(4) for CSVS information . 
+On the first page you can see a start button to start using the application (1), a principal menu(2) and button "i"(3) for CSVS information . 
 
 
 
