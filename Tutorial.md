@@ -106,11 +106,17 @@ This tab shows the effect associated with the region where the variant is locate
 
 ## Stats
 
+In the stats tab, we can see different graphs on the database.
+
 ### Variants and samples per disease
 ![stats](https://github.com/babelomics/csvs/wiki/images/stats.png)
-
+The csvs database is divided into different subpopulations, in the upper graph you can see the number of variants for each subpopulation, and in the lower graph you can see the number of samples for each subpopulation.
 
 ### Variants and samples per technology
 ![stats2](https://github.com/babelomics/csvs/wiki/images/stats2.png)
 
+In the csvs database, the sequencing technology with which these data have been produced is recorded. You can see a graph of the variants that exist for each technology, and another of the samples for each technology.
 
+## Saturation
+![saturation](https://github.com/babelomics/csvs/wiki/images/saturation.png)
+In the saturation tab, the user can see the variants of each subpopulation for a search performed by region or gene.
