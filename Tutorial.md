@@ -76,7 +76,7 @@ The information shown would be the following:
 
 If the user clicks on one of the variants shown, the user will be able to see in the lower part some extra information about it.
 
-Genomic context
+### Genomic context
 
 The first tab that we find in the lower part is "Genomic context". In this tab, the variant within the genome is contextualized. In the region overview area, everything near our variant is zoomed in very far. Later and if we are with a zoom that allows it, we will see the nucleotide sequence of the reference genome GRCh37. The next display area shows the genes and transcripts. The next the snp and finally the variables of the CSVS. To move through the genome just click and drag to the direction you want.
 
@@ -84,19 +84,19 @@ With the top buttons we can control the zoom and display or hide the display of 
 
 ![gb](https://github.com/babelomics/csvs/wiki/images/genomebrowserCSVS.png)
 
-Frecuencies
+### Frecuencies
 
 In this section you can see the different frequencies in the form of a table and a graph. With the graph you can see at a glance if the variant is a rare disease or not. If it is, a point will appear on the graph, if it is very common the painted part will be larger.
 
 ![frequencies](https://github.com/babelomics/csvs/wiki/images/frequencies.png)
 
-Phenotype
+### Phenotype
 
 In addition to being able to see it in the table, in the phenotypes tab we can see a more extended description of the phenotypes that the variant has in different databases.
 
 ![phenotype](https://github.com/babelomics/csvs/wiki/images/phenotype.png)
 
-Effect
+### Effect
 
 
 This tab shows the effect associated with the region where the variant is located in the [Ensembl](https://www.ensembl.org/index.html) database.
@@ -104,13 +104,13 @@ This tab shows the effect associated with the region where the variant is locate
 ![effect](https://github.com/babelomics/csvs/wiki/images/effect.png)
 
 
-Stats
+## Stats
 
-Variants and samples per disease
+### Variants and samples per disease
 ![stats](https://github.com/babelomics/csvs/wiki/images/stats.png)
 
 
-Variants and samples per technology
+### Variants and samples per technology
 ![stats2](https://github.com/babelomics/csvs/wiki/images/stats2.png)
 
 
