@@ -2,6 +2,7 @@ In the upper right part of the page, we can always see an information button. Wh
 * Documentation
 * Mail
 
+![Information](https://github.com/babelomics/csvs/wiki/images/information.png)
 
 If the user clicks on documentation, the csvs documentation page will open.
 
