@@ -99,6 +99,8 @@ The information shown would be the following:
    * Cosmic: Catalogue Of Somatic Mutations In Cancer ([COSMIC](http://cancer.sanger.ac.uk/cosmic)), is the world's largest and most comprehensive resource for exploring the impact of somatic mutations in human cancer.In this column we note the phenotype of the variant that appears in Cosmic.
    * GWas: [GWas](https://www.ebi.ac.uk/gwas/) is a curated collection of all publiched genome-wide association studies. In this column we note the phenotype of the variant that appears in GWas.
 
+The information in the table can be filtered. If we press the button with the three stripes that is in the lower right part of the table, a drop-down is shown with all the columns of the table. Marking or unchecking the columns will be displayed or not in the table.
+
 ![save search](https://github.com/babelomics/csvs/wiki/images/save.png)
 
 By clicking on the save button at the bottom of the table, we will download the search. What we will obtain is a tabular file with the name of the variants and the maf of the CSVS, both genotypic and its frequency.
