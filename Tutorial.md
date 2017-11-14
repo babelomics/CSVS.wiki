@@ -58,6 +58,8 @@ The CSVS tool provides various search filters.
 
 When the user selects the desired filters, he must press to search to perform the search.The search result will be displayed in a data table. The table shows the variants of the CSVS database enriched with other annotations from [Cellbase](https://www.ncbi.nlm.nih.gov/pubmed/22693220). Cellbase is a database that integrates the most relevant biological information about genomic features and proteins, gene expression regulation, functional annotation, genomic variation and systems biology. Cellbase use the most relevant repositories such as Ensembl, Uniprot, Clinvar, COSMIC or IntAct among many others. For more information about cellbase click [here](http://docs.opencb.org/display/cellbase/Overview).
 
+The table shows the results in page form, that is, it shows the first ten results, and to see the next ones we must press the bottom button of the table ">" or move with the wheel of our mouse down on the table. To see the previous results, press the lower button "<" or move with the mouse wheel up. If you click on the ">>" button, the results of the last page will be shown, in the same way if you press "<<" the results of the first page will be shown. It is also possible to directly access a page by entering the desired number in the lower input of the table.
+
 ![search done](https://github.com/babelomics/csvs/wiki/images/searchdone.png)
 
 The information shown would be the following:
@@ -96,6 +98,8 @@ The information shown would be the following:
    * Clinvar: [Clinvar](https://www.clinicalgenome.org/data-sharing/clinvar/) is a public archive of reports of the relationships among human variations and phenotypes hosted by the National Center for Biotechnology Information (NCBI) and funded by intramural National Institutes of Health (NIH) funding. In this column we note the phenotype of the variant that appears in Clinvar.
    * Cosmic: Catalogue Of Somatic Mutations In Cancer ([COSMIC](http://cancer.sanger.ac.uk/cosmic)), is the world's largest and most comprehensive resource for exploring the impact of somatic mutations in human cancer.In this column we note the phenotype of the variant that appears in Cosmic.
    * GWas: [GWas](https://www.ebi.ac.uk/gwas/) is a curated collection of all publiched genome-wide association studies. In this column we note the phenotype of the variant that appears in GWas.
+
+The information in the table can be filtered. If we press the button with the three stripes that is in the lower right part of the table, a drop-down is shown with all the columns of the table. Marking or unchecking the columns will be displayed or not in the table.
 
 ![save search](https://github.com/babelomics/csvs/wiki/images/save.png)
 
