@@ -1,6 +1,9 @@
 In the upper right part of the page, we can always see an information button. When you open it, different options will appear:
 * Documentation
-* Mail
+* Tutorial
+* Source code
+* Send an email
+* Go to git issue
 
 ![Information](https://github.com/babelomics/csvs/wiki/images/information.png)
 
