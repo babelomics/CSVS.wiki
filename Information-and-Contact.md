@@ -5,7 +5,7 @@ In the upper right part of the page, we can always see an information button. Wh
 * Send an email
 * Go to git issue
 
-![Information](https://github.com/babelomics/csvs/wiki/images/information.png)
+![Information](https://github.com/babelomics/csvs/wiki/images/information1.png)
 
 If the user clicks on documentation, the csvs documentation page will open.
 
