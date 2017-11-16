@@ -1,4 +1,4 @@
-## **Tutorial**
+# **Tutorial**
 
 To start using CSVS can access the CSVS web on this [link](http://csvs.babelomics.org/).
 
@@ -7,9 +7,9 @@ To start using CSVS can access the CSVS web on this [link](http://csvs.babelomic
 
 On the first page you can see a start button to start using the application (1), a principal menu(2) and button "i"(3) for CSVS information . 
 
+When the user click on start or on the search tab, what the user will see will be the search tab.
 
-
-
+## **Search**
 ![filters](https://github.com/babelomics/csvs/wiki/images/busqueda1.png)
 
 
