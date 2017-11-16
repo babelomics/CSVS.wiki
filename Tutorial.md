@@ -94,6 +94,8 @@ The information shown would be the following:
     * Negative scores -- Measure acceleration, which is faster evolution than expected, at sites that are predicted to be fast-evolving.
 * GERP: GERP identifies constrained elements in multiple alignments by quantifying substitution deficits.
 * CADD: Measures deleterious deletion of single nucleotide variants as well as insertion / deletion variants in the human genome.
+* Consequence type: the location or effect of a sequence variation on a transcript. 
+We also collect this information from the cellbase database that is annotated with ensembl. You can find the information about the calculation of the consequence type of ensembl [here](https://www.ensembl.org/info/genome/variation/predicted_data.html).
 * Phenotypes:
    * Clinvar: [Clinvar](https://www.clinicalgenome.org/data-sharing/clinvar/) is a public archive of reports of the relationships among human variations and phenotypes hosted by the National Center for Biotechnology Information (NCBI) and funded by intramural National Institutes of Health (NIH) funding. In this column we note the phenotype of the variant that appears in Clinvar.
    * Cosmic: Catalogue Of Somatic Mutations In Cancer ([COSMIC](http://cancer.sanger.ac.uk/cosmic)), is the world's largest and most comprehensive resource for exploring the impact of somatic mutations in human cancer.In this column we note the phenotype of the variant that appears in Cosmic.
