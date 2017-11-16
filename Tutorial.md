@@ -137,7 +137,7 @@ This tab shows the effect associated with the region where the variant is locate
 
 ## Stats
 
-In the stats tab, we can see different graphs on the database.
+In the stats tab, we can see different graphs on the database.Any of the following graphics can be printed or downloaded in different formats: png, jpeg, PDF and SVG.
 
 ### Variants and samples per disease
 ![stats](https://github.com/babelomics/csvs/wiki/images/stats.png)
