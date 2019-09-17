@@ -112,6 +112,9 @@ By clicking on the save button at the bottom of the table, we will download the 
 
 If the user clicks on one of the variants shown, the user will be able to see in the lower part some extra information about it.
 
+
+Note: The number of variants found can not exceed the maximum and only the first variants are returned. You can limit your search or go to the Downloads tab
+
 ### Genomic context
 
 The first tab that we find in the lower part is "Genomic context". In this tab, the variant within the genome is contextualized. In the region overview area, everything near our variant is zoomed in very far. Later and if we are with a zoom that allows it, we will see the nucleotide sequence of the reference genome GRCh37. The next display area shows the genes and transcripts. The next the snp and finally the variables of the CSVS. To move through the genome just click and drag to the direction you want.
@@ -169,4 +172,5 @@ This graphic can be downloaded in the same way as the images in the stats tab. B
 ## Downloads
 
 ![downloads](https://github.com/babelomics/csvs/wiki/images/downloads.png)
-In the downloads tab, we can downloads variants from differents groups: All, MGP controls, Healthy controls, MGP and IBS and Healthy controls, and 24 independents groups.
+In the downloads tab, we can downloads aggregated data from differents groups: All, MGP controls, Healthy controls, MGP and IBS and Healthy controls, and 24 independents groups.
+Click on the "Downloads" tab, and "download agreement" form. Complete and sign this form ("Terms and conditions for the use of data downloaded") and forward it to csvs@clinbioinfosspa.es. You will be sent a temporary link to download the dataset.
