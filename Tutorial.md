@@ -25,7 +25,6 @@ The CSVS tool provides various search filters.
 
 2. Subpopulations:
 
-    * MGP (267 healthy controls)
     * IBS (107 Spanish individuals from 1000genomes)
     * Healthy controls
     * I Certain infectious and parasitic diseases
@@ -50,10 +49,39 @@ The CSVS tool provides various search filters.
     * XX External causes of morbidity and mortality
     * XXI Factors influencing health status and contact with health services
     * XXII Codes for special purposes
-    * V Mental and behavioural disorders(controls): This last group corresponds to parents of people with "Mental and behavioral disorders" but they do not seem like this disease.
-
+    * MGP (267 healthy controls)
+    * MGP (healthy controls, Solid 4)    
+    
+    In addition, new groups have been add and these correspond to parents of people in that group, but they do not seem like this disease.
+    
+    * I Certain infectious and parasitic diseases (controls)
+    * II Neoplasms (controls)
+    * III Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (controls)
+    * IV Endocrine, nutritional and metabolic diseases (controls)
+    * V Mental and behavioural disorders (controls):
+    * VI Diseases of the nervous system (controls)
+    * VII Diseases of the eye and adnexa (controls)
+    * VIII Diseases of the ear and mastoid process (controls)
+    * IX Diseases of the circulatory system (controls)
+    * X Diseases of the respiratory system (controls)
+    * XI Diseases of the digestive system (controls)
+    * XII Diseases of the skin and subcutaneous tissue (controls)
+    * XIII Diseases of the musculoskeletal system and connective tissue (controls)
+    * XIV Diseases of the genitourinary system (controls)
+    * XV Pregnancy, childbirth and the puerperium (controls)
+    * XVI Certain conditions originating in the perinatal period (controls)
+    * XVII Congenital malformations, deformations and chromosomal abnormalities (controls)
+    * XVIII Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (controls)
+    * XIX Injury, poisoning and certain other consequences of external causes (controls)
+    * XX External causes of morbidity and mortality (controls)
+    * XXI Factors influencing health status and contact with health services (controls)
+    * XXII Codes for special purposes (controls)
+    
+    The subpopulation is displayed if there is data.
+    
 3. Technologies: CSVS has data from different sequencing technologies. If you wish, you can filter by Illumina, Solid, Roche 454, IonTorrent / IonProton or Nanopore.
 
+    The Technology is displayed if there is data
 
 ![CSVS search](https://github.com/babelomics/csvs/wiki/images/busqueda.png)
 
@@ -69,22 +97,21 @@ The information shown would be the following:
 * Alleles: Alleles of the variant.
 * Gene: Gene or genes in which the variant is located.
 * Id: Identifier of the variant.
-* MAF
-    * Genotypes
+* Genotypes
         * 0/0: Counting 0/0.
         * 0/1: Counting 0/1.
         * 1/1: Counting 1/1.
         * ./.:Missing values.
-    * Freq
+* Freq
         * 0Freq: Frequency of 0.
         * 1Freq: Frequency of 1.
         * MAF: Minor allele frequency.
-* 1000G MAF(phase 3)
+* 1000G AAF(phase 3) (Alternate Allele Frequency)
     * ALL: Frequency recorded in 1000G for the variant selected for the entire population.
     * EUR: Frequency recorded in 1000G for the variant selected for the European population.
-* ExAC
+* ExAC AAF (Alternate Allele Frequency)
     * ALL: Frequency recorded in ExAC database for the variant for the entire population.
-* ESP 6500
+* ESP 6500 AFF (Alternate Allele Frequency)
     * ALL: Frequency recorded in ESP 6500 database for the variant for the entire population.
     * Eur.Ame.: Frecuency recorded in ESP6500 database for the variant for European Amerindian.
 * SIFT: Parameter that predicts whether the substitution of an amino acid affects the function of the protein based on the sequence homology and the physical properties of the amino acids. SIFT can be applied to natural non-synonymous polymorphisms and laboratory-induced missense mutations.
@@ -102,6 +129,7 @@ We also collect this information from the Cellbase database that is annotated wi
    * Cosmic: Catalogue Of Somatic Mutations In Cancer ([COSMIC](http://cancer.sanger.ac.uk/cosmic)), is the world's largest and most comprehensive resource for exploring the impact of somatic mutations in human cancer.In this column we note the phenotype of the variant that appears in Cosmic.
    * GWas: [GWas](https://www.ebi.ac.uk/gwas/) is a curated collection of all publiched genome-wide association studies. In this column we note the phenotype of the variant that appears in GWas.
 
+   
 The size of the columns in the table is modifiable. If the user wants to make the width of a column smaller or bigger, just place the mouse on the edge of the column header that you want to modify until the icon of the two arrows appears, press the mouse and move towards the right or to the left becomes larger or smaller respectively.
 
 The information in the table can be filtered. If we press the button with the three stripes that is in the lower right part of the table, a drop-down is shown with all the columns of the table. Marking or unchecking the columns will be displayed or not in the table.
