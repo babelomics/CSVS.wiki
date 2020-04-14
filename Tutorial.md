@@ -84,7 +84,7 @@ The CSVS tool provides various search filters.
     The technology is displayed if there is data.
 
 4. Highlights: You can color the results of SIFT, Polyphen, CADD, GERP selected <, <=,>,> = or consequence type selected SO terms.
-![CSVS highlights1](https://github.com/babelomics/csvs/wiki/images/highlights1.png)
+![CSVS highlights](https://github.com/babelomics/csvs/wiki/images/highlights.png)
 ![CSVS highlights2](https://github.com/babelomics/csvs/wiki/images/highlights2.png)
 
     NOTE: When there are several Consequence types, the worst one is selected according to cellbase. To see all, select the variants and click on the Effect tab
