@@ -88,7 +88,7 @@ The CSVS tool provides various search filters.
 ![CSVS highlights](https://github.com/babelomics/csvs/wiki/images/highlights.png)
 ![CSVS highlights2](https://github.com/babelomics/csvs/wiki/images/highlights2.png)
 
-    NOTE: When there are several Consequence types, the worst one is selected according to cellbase. To see all, select the variants and click on the Effect tab
+NOTE: When there are several Consequence types, the worst one is selected according to cellbase. To see all, select the variants and click on the Effect tab
 
 ![CSVS search](https://github.com/babelomics/csvs/wiki/images/search.png)
 
