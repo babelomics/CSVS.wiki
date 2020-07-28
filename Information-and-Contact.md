@@ -3,7 +3,6 @@ In the upper right part of the page, we can always see an information button. Wh
 ![Information](https://github.com/babelomics/csvs/wiki/images/infoMenu.png)
 
 * Documentation: Clicking shows the homepage of this documentation.
-* Tutorial: Clicking shows the tutorial page of this documentation.
 * Source code: Clicking takes you to the csvs source code hosted on github.
 * Send an email:The user can send an email to csvs@clinbioinfosspa.es or you can use the maintenance service of the CSVS tool. In the subject you can select the reason for your email:
    1. Suggest: suggestions on changes to the tool.
