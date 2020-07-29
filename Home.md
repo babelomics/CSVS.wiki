@@ -1,17 +1,20 @@
-Welcome to the **CSVS** wiki!
+# Home Page
+
+To start using CSVS can access the CSVS web on this [link](http://csvs.babelomics.org/).
 
 
-## Introduction
+![CSVS start](./images/inicialnum.png)
+
+On the first page you can see a start button to start using the application (1), a principal menu (2) and button "?"(3) for CSVS information.
+ 
+Read and accept "Terms and conditions for the use of the CSVS database"
+![Iagree](./images/iagree.png).
+
+When the user clicks on "Start" ![Start](./images/start.png) or on the [Search](https://github.com/babelomics/csvs/wiki/Search) tab, what the user will see will be the search tab.
 
 
-![CSVS](https://github.com/babelomics/csvs/wiki/images/initial.png)
+[< Previous]:my_(https://github.com/babelomics/csvs/wiki/Introduction) 'Introducction'
+[< Previous]
 
-Welcome to the Collaborative Spanish Variant Server. **CSVS** was created to provide information about the variability of the Spanish population to the scientific/medical community. It is useful for filtering polymorphisms and local variations in the process of prioritizing candidate disease genes. **CSVS** currently stores information on **2027** unrelated Spanish individuals. 
-
-### CSVS structure
-
-The csvs has the following architecture:
-
-![Arquitecture](https://github.com/babelomics/csvs/wiki/images/arquitectura.jpg)
-
-It consists of a proprietary database where the data of the variants and their associated counts are stored. The vcf or the vcf aggregates coming from different collaborators are entered into the database by a maintainer of the CSVS. A web is used to visualize the variants. The web in addition to providing a graphical interface for displaying variants, enriches the information with annotation from the [Cellbase Database](https://www.ncbi.nlm.nih.gov/pubmed/22693220).
+[> Next]:my_(https://github.com/babelomics/csvs/wiki/Search) 'Search'
+[> Next] 

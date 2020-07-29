@@ -1,6 +1,6 @@
 In the upper right part of the page, we can always see an information button. When you open it, different options will appear:
 
-![Information](https://github.com/babelomics/csvs/wiki/images/infoMenu.png)
+![Information](./images/infoMenu.png)
 
 * Documentation: Clicking shows the homepage of this documentation.
 * Source code: Clicking takes you to the csvs source code hosted on github.
@@ -11,4 +11,5 @@ In the upper right part of the page, we can always see an information button. Wh
 * How to cite: Clicking shows conditions to use CSVS database.
 
 
-
+[< Previous]:my_(https://github.com/babelomics/csvs/wiki/Downloads) 'Downloads'
+[< Previous]
