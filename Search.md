@@ -130,6 +130,8 @@ When the user selects the desired filters, he must press to search to perform th
 
 ![search done](./images/searchdone.png)
 
+### Fields
+
 The information shown would be the following:
 * Chr: Chromosome position.
 * Position: Variant position.
