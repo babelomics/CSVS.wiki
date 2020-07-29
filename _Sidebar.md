@@ -7,9 +7,9 @@ Table of contents:
 2. [Home Page](https://github.com/babelomics/CSVS/wiki/)
 3. [Search](./Search)
 
-   3.1 [Filters](./#Filters)
+   3.1 [Filters](#Filters)
    
-   3.2 [Results](./#Results)
+   3.2 [Results](#Results)
    - [Other features table result](#Other-features-table-result)
    - [Extra information](#Extra-information)
         - [Genomic context](#Genomic-context)            
