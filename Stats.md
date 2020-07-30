@@ -19,4 +19,4 @@ The user can deactivate the subpopulations that he wishes in the graph by clicki
 In the csvs database, the sequencing technology with which these data have been produced is recorded. You can see a graph of the variants that exist for each technology, and another of the samples for each technology.
 
 
-[< Previous](./Introduction 'Introducction') | [> Next](./Search 'Search')
+[> Previous](./Search 'Search') | [> Next](./Saturation 'Saturation')
