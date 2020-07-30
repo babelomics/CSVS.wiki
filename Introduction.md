@@ -12,6 +12,4 @@ The csvs has the following architecture:
 
 It consists of a proprietary database where the data of the variants and their associated counts are stored. The vcf or the vcf aggregates coming from different collaborators are entered into the database by a maintainer of the CSVS. A web is used to visualize the variants. The web in addition to providing a graphical interface for displaying variants, enriches the information with annotation from the [Cellbase Database](https://www.ncbi.nlm.nih.gov/pubmed/22693220).
 
-
-[> Next]:my_(https://github.com/babelomics/csvs/wiki/Home) 'Home page'
-[> Next] 
+[> Next](./Home 'Home page')

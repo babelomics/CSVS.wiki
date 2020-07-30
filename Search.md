@@ -204,7 +204,7 @@ If the user clicks on one of the variants shown, the user will be able to see in
 ![searchdone_extra](./images/searchdone_extra.png)
 
 
-#### Genomic context
+#### Genomic context 
 
 The first tab that we find in the lower part is "Genomic context". In this tab, the variant within the genome is contextualized. In the region overview area, everything near our variant is zoomed in very far. Later and if we are with a zoom that allows it, we will see the nucleotide sequence of the reference genome GRCh37. The next display area shows the genes and transcripts. The next the snp and finally the variables of the CSVS. To move through the genome just click and drag to the direction you want.
 
@@ -212,6 +212,16 @@ With the top buttons we can control the zoom and display or hide the display of 
 
 ![gb](./images/genomebrowserCSVS.png)
 
+You can see more information, simply pointing the cursor over the region, gen, snp o variant.
+
+![region](./images/genomic_context_region.png) ![gene](./images/genomic_context_gene.png)    
+![snp](./images/genomic_context_snp.png)     ![variant](./images/genomic_context_csvs.png)
+
+In addition, click a snp, you get more information (transcripts):
+    
+ ![genomic-context-snp-inf](./images/genomic_context_snp_inf.png)
+ ![genomic_context_snp_transc](./images/genomic_context_snp_transc.png)
+ 
 #### Frecuencies
 
 In this section you can see the different frequencies in the form of a table and a graph. With the graph you can see at a glance if the variant is a rare disease or not. If it is, a point will appear on the graph, if it is very common the painted part will be larger.
@@ -233,8 +243,4 @@ This tab shows the effect associated with the region where the variant is locate
 
 
 
-[< Previous]:my_(https://github.com/babelomics/csvs/wiki/Home) 'Home page'
-[< Previous]
-
-[> Next]:my_(https://github.com/babelomics/csvs/wiki/Stats) 'Stats'
-[> Next] 
+[< Previous](./Home 'Home page')  |  [> Next](./Stats 'Stats')

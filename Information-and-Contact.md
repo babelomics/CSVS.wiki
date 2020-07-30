@@ -11,5 +11,4 @@ In the upper right part of the page, we can always see an information button. Wh
 * How to cite: Clicking shows conditions to use CSVS database.
 
 
-[< Previous]:my_(https://github.com/babelomics/csvs/wiki/Downloads) 'Downloads'
-[< Previous]
+[< Previous](./Downloads 'Downloads')
