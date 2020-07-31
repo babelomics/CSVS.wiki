@@ -222,7 +222,7 @@ In addition, click a snp, you get more information (transcripts):
  ![genomic-context-snp-inf](./images/genomic_context_snp_inf.png)
  ![genomic_context_snp_transc](./images/genomic_context_snp_transc.png)
  
-#### Frecuencies
+#### Frequencies
 
 In this section you can see the different frequencies in the form of a table and a graph. With the graph you can see at a glance if the variant is a rare disease or not. If it is, a point will appear on the graph, if it is very common the painted part will be larger.
 

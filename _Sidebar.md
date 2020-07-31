@@ -17,7 +17,7 @@ Table of contents:
    - [Other features table result](./Search#Other-features-table-result)   
    - [Extra information](./Search#Extra-information)
         - [Genomic context](./Search#Genomic-context)            
-        - [Frecuencies](./Search#Frequencies)      
+        - [Frequencies](./Search#Frequencies)      
         - [Phenotype](./Search#Phenotype)      
         - [Effect](./Search#Effect)
         
