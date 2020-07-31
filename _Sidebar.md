@@ -6,7 +6,7 @@ Table of contents:
   
 2. [Home Page](https://github.com/babelomics/CSVS/wiki/)
 
-   2.1 [Beacon network](./#Beacon-network)
+   2.1 [Beacon](./#Beacon)
    
 3. [Search](./Search)
 
