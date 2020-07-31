@@ -116,7 +116,7 @@ An example from the use:
 ![CSVS highlights](./images/highlights.png)
 
 
-NOTE: When there are several Consequence types, the worst one is selected according to cellbase. To see all, select the variants and click on the [Effect tab](https://github.com/babelomics/CSVS/wiki/).
+NOTE: When there are several Consequence types, the worst one is selected according to cellbase. To see all, select the variants and click on the [Effect tab](./Search#Effect).
 
 
 
