@@ -5,14 +5,16 @@ Table of contents:
    1.1 [CSVS structure](./Introduction#CSVS-structure)
   
 2. [Home Page](https://github.com/babelomics/CSVS/wiki/)
+
+   2.1 [Beacon network](./#Beacon-network)
+   
 3. [Search](./Search)
 
    3.1 [Filters](./Search#Filters)
    
    3.2 [Results](./Search#Results)
-   - [Fields](./Search#fields)
-   - [Other features table result](./Search#Other-features-table-result)
-   
+   - [Fields](./Search#Fields)
+   - [Other features table result](./Search#Other-features-table-result)   
    - [Extra information](./Search#Extra-information)
         - [Genomic context](./Search#Genomic-context)            
         - [Frecuencies](./Search#Frequencies)      
