@@ -154,7 +154,10 @@ The information shown would be the following:
     * ALL: Frequency recorded in ExAC database for the variant for the entire population.
 * ESP 6500 AAF: Alternate Allele Frequency in Exome Sequencing Project (ESP) database
     * ALL: Frequency recorded in ESP 6500 database for the variant for the entire population.
-    * EA: Frecuency recorded in ESP6500 database for the variant for European Amerindian.
+    * EA: Frecuency recorded in ESP6500 database for the variant for European Amerindian.    
+* gnomAD AAF: Alternate Allele Frequency in Genome Aggregation Database (gnomAD). 
+    * GENOME ALL: Frequency recorded in gnomAD database for the variant for the entire population (genome).
+    * EXOME ALL: Frecuency recorded in gnomAD database for the variant for the entire population (exome).
 * SIFT: SIFT score predicts whether an amino acid substitution affects protein function. SIFT value less than 0.05 represents a \'deleterious\' prediction. SIFT value greater than or equal to 0.05 represents a \'tolerated\' prediction
 * Polyphen: Polyphen score predicts the possible impact of an aninoacid subsitution on the structure and function of a protein. Polyphen scores can be benign (<0.446), possibly damaging (0.446-0.908) or probably damaging (>0.908).
 * phastCons: phastCons scores represent probabilities of negative selection and range between 0 and 1
