@@ -176,12 +176,15 @@ We also collect this information from the Cellbase database that is annotated wi
    
 * Pathopedia: clinical significance's wiki.  
    CSVS users can add reviews about the clinical significance of a variant.
+   
    ![pathopedia_new](./images/pathopedia/pathopedia_new.png)
    
    A graph with the contributions already published will be displayed.
+   
    ![pathopedia](./images/pathopedia/pathopedia.png)  
    
    There is the option of viewing all comments, filtering them by clinical significance and ordering them by creation date in the system (by default, the last created ones are displayed)
+   
    ![pathopedia_resume](./images/pathopedia/pathopedia_resume.png)
    ![pathopedia_all_filter](./images/pathopedia/pathopedia_all_filter.png)
    ![pathopedia_all_sort](./images/pathopedia/pathopedia_all_sort.png)
