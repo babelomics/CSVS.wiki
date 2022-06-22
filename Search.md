@@ -169,10 +169,14 @@ We also collect this information from the Cellbase database that is annotated wi
 * Phenotypes: Information about relationships among human variations and Clinvar and Cosmic databases.
    * Clinvar: [Clinvar](https://www.clinicalgenome.org/data-sharing/clinvar/) is a public archive of reports of the relationships among human variations and phenotypes hosted by the National Center for Biotechnology Information (NCBI) and funded by intramural National Institutes of Health (NIH) funding. In this column we note the phenotype of the variant that appears in Clinvar.
    * Cosmic: Catalogue Of Somatic Mutations In Cancer ([COSMIC](http://cancer.sanger.ac.uk/cosmic)), is the world's largest and most comprehensive resource for exploring the impact of somatic mutations in human cancer.In this column we note the phenotype of the variant that appears in Cosmic.
+* Pharmacogenomic: Informacion about haplotype associated with the variant. Shows only match with Ref>Ref and Ref>Alt. View extra information in [Pharmacogenomic](./Search#Pharmacogenomic)
+
+  ![pharmacogenomic_example](./images/pharmacogenomic_example.png) 
+  
 * Contact request: Send a request to the reporter of this variant.
    Click ![contact_ico](./images/contact_ico.png)and complete the form.
     
-   ![contact_new](./images/contact_new.png)
+   ![contact_new](./images/contact_new.png) 
    
 * Pathopedia: clinical significance's wiki.  
    CSVS users can add reviews about the clinical significance of a variant.
@@ -259,6 +263,19 @@ This tab shows the effect associated with the region where the variant is locate
 
 ![effect](./images/effect.png)
 
+
+#### Pharmacogenomic
+
+
+This tab shows the info pharmacogenomic associated with the variant is located in the [pharmgkb](https://www.pharmgkb.org/) 
+
+The PharmGKB is a NIH NHGRI sponsored research project (U24HG010615) funded to collect, encode, and disseminate knowledge about the impact of human genetic variations on drug response. ([Cite](https://www.pharmgkb.org/page/citingPharmgkb)) 
+
+
+The infomation that CSVS provides is gene, haplotype and number of variants container the haplotyple.
+
+
+![pharmacogenomic](./images/pharmacogenomic.png)
 
 
 [< Previous](./Home 'Home page')  |  [> Next](./Stats 'Stats')

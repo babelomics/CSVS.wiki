@@ -20,6 +20,7 @@ Table of contents:
         - [Frequencies](./Search#Frequencies)      
         - [Phenotype](./Search#Phenotype)      
         - [Effect](./Search#Effect)
+        - [Pharmacogenomic](./Search#Pharmacogenomic)
         
 4. [Stats](./Stats)
 
