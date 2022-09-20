@@ -47,7 +47,7 @@ The CSVS tool provides various search filters (left column).
     * MGP (267 healthy controls)
     * MGP (healthy controls, Solid 4)    
     
-    In addition, new groups have been added and these correspond to parents of people in that group, but they do not seem like this disease.
+    In addition, new groups have been added and these correspond to parents of people in that group, but **NOTE:** **they do not seem like this disease**, nevertheless **you can not discard they are carrier for pathogenic variants in the case of recessive diseases**.
     
     * I Certain infectious and parasitic diseases (controls)
     * II Neoplasms (controls)
