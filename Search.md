@@ -174,7 +174,7 @@ We also collect this information from the Cellbase database that is annotated wi
   ![pharmacogenomic_example](./images/pharmacogenomic_example.png) 
 
 
-* Secondary finding: CSVS database has been interrogated in the search of secondary finding variants following the ACMG recommendations. Pathogenic or likely pathogenic variants according to ClinVar (version database to date October 27, 2022) or ACMG classification obtained with InterVar software were determined in a list of 78 actionable genes (ACMG v3.1, https://doi.org/10.1016/j.gim.2022.04.006).
+* Secondary finding: CSVS database has been interrogated in the search of secondary finding variants following the ACMG recommendations. Pathogenic or likely pathogenic variants according to ClinVar or ACMG classification obtained with InterVar software were determined in a list of 78 actionable genes (ACMG v3.1, https://doi.org/10.1016/j.gim.2022.04.006).
 
   For these variants, phenotype and OMIM disorder related with the gene are indicated in the “Secondary Findings” field, as well as the inheritance model for the disease (AD, autosomal dominant; AR, autosomal recessive; SD, semidominant; XL, X-linked). External link to the OMIM disorder is available if you click on the text (see documentation for more information).
 
