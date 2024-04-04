@@ -21,4 +21,4 @@ In the upper right part of the page, we can always see an information button. Wh
 
     
 
-[< Previous](./PRS 'Polygenic Risk Scores')
+[< Previous](./PGS 'Polygenic Scores')

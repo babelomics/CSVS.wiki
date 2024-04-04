@@ -30,5 +30,5 @@ Table of contents:
    
 5. [Saturation](./Saturation)
 6. [Downloads](./Downloads)
-7. [Polygenic Risk Scores (PRS)](./PRS)
+7. [Polygenic Scores (PGS)](./PGS)
 8. [Information and contact](./Information-and-Contact)
