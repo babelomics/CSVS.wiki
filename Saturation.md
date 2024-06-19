@@ -12,4 +12,4 @@ This graphic can be downloaded in the same way as the images in the stats tab. B
 
 ![save_graphic](./images/save_graphic.png) 
 
-[< Previous](./Stats 'Stats') | [> Next](./Downloads 'Downloads')
+[< Previous](./Stats 'Stats') | [> Next](./PGS 'Polygenic Scores') 

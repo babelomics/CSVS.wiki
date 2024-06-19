@@ -1,4 +1,5 @@
 # Search
+
 ![filters](./images/search1.png)
 
 
@@ -10,11 +11,11 @@ The CSVS tool provides various search filters (left column).
 1. Position: 
 
 	This filters is required and have two possibilities:  
-    *  Chromosomal Location: Region where narrow your search. Chromosome:Start-End. Ex.: 1:10004570-1004646.
+    *  Chromosomal Location: Region where narrow your search. Chromosome:Start-End. Ex.: 1:10004570-10046460.
     *  Gene: Visualize a particular gene. If you want see more than one gene, separate them with commas. Ex.: BRCA2,FAT3.
     The maximum number of genes you accept is 5.
     
-    You must indicate a search region or a gene to Search.
+    You must indicate a search region y/or a gene to Search.
 
 2. Subpopulations:
 
@@ -136,7 +137,7 @@ The information shown would be the following:
 * Chr: Chromosome position.
 * Position: Variant position.
 * Alleles: Alleles of the variant.
-* Gene: Gene or genes in which the variant is located.
+* Gene: Gene or genes in which the variant is located o related.
 * Id: Identifier of the variant.
 * Genotype: Genotype counts:
     * 0/0: homozygous reference
@@ -181,8 +182,19 @@ We also collect this information from the Cellbase database that is annotated wi
   In order to explore the frequency or prevalence of a certain variant as secondary finding, be aware of the following: CSVS not only contains variants from healthy individuals, but also from affected individuals by diverse pathologies, therefore, in order not to include likely diagnostic variants as secondary findings, affected subpopulations with a related phenotype have to be discarded from the search.
   
   ![secondary-findings_example](./images/secondary_findings.png)
-  
 
+* Methylation: Information about methylation statistics associated with the location of the variant (chromosomal position).
+    * Samples/All:
+       * samples: Number of samples that contain methylation position and that meet the filters (subpopulation) in this position.
+       * all: Number of all samples that contain methylation position (without filters).
+    * Avg: Average
+    * stdDesv: Standard deviation
+
+  When you click on the row, you can see additional methylation information in the bottom area.
+
+  If you need apply more filters about methylation position, go to tab "Methylation".
+  
+  ![methylation](./images/methylation.png)
 
 * Contact request: Send a request to the reporter of this variant.
    Click ![contact_ico](./images/contact_ico.png)and complete the form.
@@ -227,8 +239,18 @@ We also collect this information from the Cellbase database that is annotated wi
 
   ![save search](./images/save.png)
 
+* Copy to clipboard: If the user double-clicks a row, the information will be copied to the clipboard. 
+  To make use of the copied information use "paste" (for example: CONTROL+V, right click and paste ...)
 
+  The clipboard icon will be hidden after 2 seconds.
 
+  The Information copied is different according to the table:
+  * Variants: "chromosome: reference position>alternative". Example: 16:4932902 G>A
+   ![copy](./images/copy.png)
+  * Methylation: "chromosome:position". Example: 1:999724
+    ![copy_methylation](./images/copy_methylation.png)
+  
+   
 
 
 ### Extra information
@@ -288,5 +310,25 @@ The infomation that CSVS provides is gene, haplotype and number of variants cont
 
 ![pharmacogenomic](./images/pharmacogenomic.png)
 
+
+#### Methylation
+
+This tab shows the info methylation associated with the variant position.
+
+You can see the graph of all the samples that have this methylation position.
+Additionally, there are some statistical information, as min, max, mean or quartiles that help us to understand the distribution.
+
+There are two groups:
+* Subpopulations: All selected subpopulations
+  NOTE: If you selected "Healthy controls" this included this option. This also happens when you don't select any subpopulations.
+  This information takes into account all selected filters.
+* Healthy controls: Only group "Healthy controls"
+  NOTE: This information takes into account the selected filters and
+  existing in methylation (subpopulation).
+
+The graph shows the red line that corresponds to the average Healthy Control.
+
+
+![pharmacogenomic](./images/methylation_extra.png)
 
 [< Previous](./Home 'Home page')  |  [> Next](./Stats 'Stats')

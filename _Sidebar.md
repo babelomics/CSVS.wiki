@@ -29,6 +29,7 @@ Table of contents:
    4.2  [Variants and samples per technology](./Stats#Variants-and-samples-per-technology)
    
 5. [Saturation](./Saturation)
-6. [Downloads](./Downloads)
-7. [Polygenic Scores (PGS)](./PGS)
-8. [Information and contact](./Information-and-Contact)
+6. [Polygenic Scores (PGS)](./PGS)
+7. [Methylation](./Methylation)
+8. [Downloads](./Downloads)
+9. [Information and contact](./Information-and-Contact)

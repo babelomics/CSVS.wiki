@@ -15,4 +15,4 @@ The pipeline used to generate the spanish PGS reference distributions can be fou
 
 
 
-[< Previous](./Downloads 'Downloads') | [> Next](./Information-and-Contact 'Information and contact')
+[< Previous](./Saturation 'Saturation') | [> Next](./Methylation.md 'Methylation')
