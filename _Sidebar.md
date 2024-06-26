@@ -27,7 +27,9 @@ Table of contents:
    4.1 [Variants and samples per disease](./Stats#Variants-and-samples-per-disease)
    
    4.2  [Variants and samples per technology](./Stats#Variants-and-samples-per-technology)
-   
+
+   4.3  [Samples per methylation](./Stats#Samples-per-methylation)
+
 5. [Saturation](./Saturation)
 6. [Polygenic Scores (PGS)](./PGS)
 7. [Methylation](./Methylation)
