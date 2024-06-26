@@ -3,7 +3,7 @@
 
 The Methylation tab contains information on methylation positions for a Spanish population.
 
-The samples belong to people who may or may not be within the CSVS. We collect statistical information (mean, standard deviation).
+The samples belong to individuals who may or may not be within the CSVS. We collect statistical information (mean, standard deviation).
 and we annotate with CSVS frequencies.
 
 ## Filters
@@ -107,7 +107,7 @@ Similar to Search CSVS, the tool provided search filters (left column).
    * Min
    * Max
 
-   If you do not select any age in the search, this filter will not be used, so all the tissue will be used.
+   If you do not select any age in the search, this filter will not be used, so all the age will be used.
 
 
 ## Results
@@ -170,11 +170,16 @@ In this section you can see the graph of all the samples that have this methylat
 Additionally, there are some statistical information, as min, max, mean or quartiles that help us to understand the distribution.
 
 There are two groups:
-* Subpopulations: All selected subpopulations 
-  NOTE: If you selected "Healthy controls" this included this option. This also happens when you don't select any subpopulations.
-  This information takes into account all selected filters.
-* Healthy controls: Only group "Healthy controls"
-  NOTE: This information takes into account all selected filters.
+* Subpopulations: All selected subpopulations.
+
+  NOTES: 
+  * If you selected "Healthy Controls", this option was included. 
+  * This also happens when you do not select any subpopulations.
+  * This information takes into account the rest of the selected filters.
+* Healthy controls: Only "Healthy controls" group.
+
+  NOTE: 
+   * This information takes into account the rest of the selected filters.
 
 The graph shows the red line that corresponds to the average Healthy Control.
 
