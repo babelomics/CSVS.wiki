@@ -21,6 +21,7 @@ Table of contents:
         - [Phenotype](./Search#Phenotype)      
         - [Effect](./Search#Effect)
         - [Pharmacogenomic](./Search#Pharmacogenomic)
+        - [Methylation](./Search#Methylation)
         
 4. [Stats](./Stats)
 

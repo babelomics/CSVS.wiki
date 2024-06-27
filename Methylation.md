@@ -81,7 +81,7 @@ Similar to Search CSVS, the tool provided search filters (left column).
    If you do not select any subpopulation in the search, this filter will not be used, so all the subpopulation will be used. 
    This is important at the moment to show the information about CSVS frequency (view more detail in section Results)
 
-3. Technologies Array: there are data from different sequencing technologies:
+3. Methylation Array: there are data from different sequencing technologies:
     * 450K
     * 850K-EPICv1
     * EPICv2
@@ -103,7 +103,7 @@ Similar to Search CSVS, the tool provided search filters (left column).
 
    If you do not select any gender in the search, this filter will not be used, so all the genders will be used.
 
-6. Sample age: range between birth and date obtain the sample. The values are inclusive.
+6. Sampling age: range between birth and date obtain the sample. The values are inclusive.
    * Min
    * Max
 
