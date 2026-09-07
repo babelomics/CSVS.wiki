@@ -175,9 +175,9 @@ We also collect this information from the Cellbase database that is annotated wi
   ![pharmacogenomic_example](./images/pharmacogenomic_example.png) 
 
 
-* Secondary finding: CSVS database has been interrogated in the search of secondary finding variants following the ACMG recommendations. Pathogenic or likely pathogenic variants according to ClinVar (version database to date October 27, 2022) or ACMG classification obtained with InterVar software were determined in a list of 78 actionable genes (ACMG v3.1, https://doi.org/10.1016/j.gim.2022.04.006).
+* Secondary finding: CSVS database has been interrogated in the search of secondary finding variants following the ACMG recommendations. Pathogenic or likely pathogenic variants according to ClinVar (version database to date February 23, 2026) or ACMG classification obtained with InterVar software were determined in a list of 84 actionable genes (ACMG v3.3, https://doi.org/10.1016/j.gim.2025.101454).
 
-  For these variants, phenotype and OMIM disorder related with the gene are indicated in the “Secondary Findings” field, as well as the inheritance model for the disease (AD, autosomal dominant; AR, autosomal recessive; SD, semidominant; XL, X-linked). External link to the OMIM disorder is available if you click on the text (see documentation for more information).
+  For these variants, phenotype and OMIM disorder related with the gene are indicated in the “Secondary Findings” field, as well as the inheritance model for the disease (AD, autosomal dominant; AR, autosomal recessive; XL, X-linked). External link to the OMIM disorder is available if you click on the text (see documentation for more information).
 
   In order to explore the frequency or prevalence of a certain variant as secondary finding, be aware of the following: CSVS not only contains variants from healthy individuals, but also from affected individuals by diverse pathologies, therefore, in order not to include likely diagnostic variants as secondary findings, affected subpopulations with a related phenotype have to be discarded from the search.
   
